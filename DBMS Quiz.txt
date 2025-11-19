@@ -1,0 +1,45 @@
+Q: What does DBMS stand for?
+A) Database Manipulation Software
+B) Data Base Managing Service
+C) Data Management Server
+D) Database Management System
+ANS:D
+
+Q: Which of the following is a feature of the relational model?
+
+A) Hierarchical data storage
+B) Record-based representation
+C) Object inheritance
+D) Network data links
+ANS:B
+
+Q: A foreign key in one table must always?
+
+A) Refer to a primary key in another table
+B) Be unique within its own table
+C) Contain NULL values only
+D) Be automatically indexed
+ANS:A
+
+Q: What is a table in a database?
+A) Collection of files
+B) Collection of related data entries
+C) Collection of queries
+D) Collection of keys
+ANS:B
+
+Q: Which key uniquely identifies each record in a table?
+A) Foreign key
+B) Candidate key
+C) Primary key
+D) Alternate key
+ANS:C
+
+Q: Which SQL statement is used to remove a table from a database?
+
+A) DELETE TABLE table_name;
+B) ERASE table_name;
+C) DROP TABLE table_name;
+D) REMOVE TABLE table_name;
+ANS:C
+

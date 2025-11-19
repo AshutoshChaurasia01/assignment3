@@ -1,0 +1,44 @@
+Q: What is the time complexity of inserting an element into a binary search tree (BST) on average?
+
+A) O(1)
+B) O(log n)
+C) O(n)
+D) O(n log n)
+ANS:B
+
+Q: Which data structure follows LIFO?
+A) Stack
+B) Queue
+C) Tree
+D) Graph
+ANS:A
+
+Q: What is the worst-case time complexity of QuickSort?
+
+A) O(n)
+B) O(log n)
+C) O(n log n)
+D) O(n²)
+ANS:D
+
+Q: Which of the following is a linear data structure?
+A) Tree
+B) Graph
+C) Linked List
+D) Hash Table
+ANS:C
+
+Q: What is the time complexity of binary search in a sorted array?
+A) O(n)
+B) O(log n)
+C) O(n^2)
+D) O(1)
+ANS:B
+
+Q: Which traversal gives nodes of a binary search tree in sorted order?
+A) Preorder
+B) Inorder
+C) Postorder
+D) Level order
+ANS:B
+

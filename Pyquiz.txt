@@ -1,0 +1,50 @@
+Q: What is the correct file extension for Python files?
+A) .pyth
+B) .py
+C) .python
+D) .pp
+ANS:B
+
+Q: Which of the following statements is True about Python sets?
+
+A) They allow duplicate values
+B) They are ordered collections
+C) They are mutable
+D) They can contain lists
+ANS:C
+
+Q: Which keyword is used to define a function in Python?
+A) func
+B) define
+C) def
+D) function
+ANS:C
+
+Q: Which of the following functions is used to get the number of items in a list?
+
+A) count()
+B) len()
+C) size()
+D) num()
+ANS:B
+
+Q: Which of the following is a mutable data type in Python?
+A) Tuple
+B) List
+C) String
+D) Frozen Set
+ANS:B
+
+Q: Which keyword is used for exception handling in Python?
+A) error
+B) catch
+C) except
+D) throw
+ANS:C
+
+Q: What is used to take user input in Python?
+A) get()
+B) input()
+C) scanf()
+D) userinp()
+ANS:B
